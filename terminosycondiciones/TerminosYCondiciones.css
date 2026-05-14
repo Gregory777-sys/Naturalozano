@@ -1,0 +1,200 @@
+* {
+    padding: 0;
+    margin: 0;
+    text-align: center;
+}
+
+.miCaja {
+    position: relative;
+    text-align: center;
+    background-image: linear-gradient(to right, #104300, #11ff00);
+    background-size: 400% 400%;
+    animation: movie 5s infinite;
+    height: 5vh;
+    padding: 40px 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    font-weight: bold;
+}
+
+.miCaja a {
+    color: fff;
+    text-decoration: none;
+}
+
+.miCaja a:hover {
+    background-image: linear-gradient(120deg, #003201, #00a002);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.miCaja li {
+    display: inline-block;
+    list-style: none;
+    text-align: center;
+    margin: 20px;
+    padding: 3px;
+    font-size: 200%;
+}
+
+span {
+    background-image: url("hojas.jpg");
+    padding: 10px 20px;
+    margin: 5px;
+    color: #fff;
+}
+
+.aceptarTerminos {
+    background-image: linear-gradient(90deg, #104300, #00a002);
+    padding: 13px 2px;
+    border-radius: 8px;
+    border: none;
+}
+
+@keyframes movie {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100%  0%;
+    }
+    100% {
+        background-position: 0%  0%;
+    }
+}
+
+a {
+    color: #fff;
+}
+
+.title {
+    font-size: 400%;
+    margin: 15%;
+    cursor: pointer;
+}
+
+.parrafo {
+    background-image: url('hojas2.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    -webkit-text-stroke: 0.2px #000;
+    color: #fff;
+    text-align: left;
+    padding: 10px;
+    margin: 20px;
+    font-size: 200%;
+    border-radius: 3px;
+    font-style: italic;
+    border: 1px solid #000;
+    font-weight: bolder;
+}
+
+@media (max-width: 768px) {
+
+   .miCaja li {
+        display: inline-block;
+        list-style: none;
+        padding: 3px;
+        font-size: 16px;
+    }
+
+    .title {
+        font-size: 33px;
+    }
+
+    .natural-url {
+        height: 20px;
+        font-size: 13px;
+        background-size: 10% 10%;
+    }
+}
+
+h3 {
+    text-align: left;
+}
+
+.texto {
+    text-align: left;
+}
+
+.natural-url {
+    background-image: url('natural.jpeg');
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px;
+    box-shadow: 10px 10px 10px  
+rgba(0, 0, 0, 0.5);    
+}
+
+h1 {
+    color: rgb(5, 5, 58);
+    font-size: 400%;
+    padding: 10px;
+    margin: 20px;
+    -webkit-text-stroke: 1px #fff;
+}
+
+.aceptar {
+    font-size: 70%;
+    padding: 15px 10px;
+    margin: 10px;
+    background-image: linear-gradient(to right, #00ff18, #005b09);
+    background-size: cover;
+    background-repeat: no-repeat;
+    font-weight: bold;
+    background-size: 400% 400%;
+    animation: movie 5s infinite;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+}
+
+.ventana-opuesta {
+    display: none;
+    top: 0;
+    left: 0;
+    position: fixed;
+    background: #fff;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+}
+
+.cerrar {
+    text-align: right;
+    height: 7vh;
+}
+
+
+.ventana {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    text-align: left;
+}
+
+span {
+    background-image: url('hojas.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 8px 5px;
+    border-radius: 5px;
+}
+
+footer {
+    background: #000;
+    padding: 20px;
+    color: #fff;
+    font-size: 200%;
+}
